@@ -1,0 +1,9 @@
+{"run_id":"raw-to-curated-001","pipeline":"raw_to_curated","event":"started","timestamp":"2024-06-01T08:00:00"}
+{"run_id":"raw-to-curated-001","pipeline":"raw_to_curated","event":"success","timestamp":"2024-06-01T08:23:00"}
+{"run_id":"curated-to-analytics-002","pipeline":"curated_to_analytics","event":"started","timestamp":"2024-06-01T09:00:00"}
+{"run_id":"curated-to-analytics-002","pipeline":"curated_to_analytics","event":"retry","timestamp":"2024-06-01T09:25:00"}
+{"run_id":"curated-to-analytics-002","pipeline":"curated_to_analytics","event":"retry","timestamp":"2024-06-01T09:46:00"}
+{"run_id":"curated-to-analytics-002","pipeline":"curated_to_analytics","event":"retry","timestamp":"2024-06-01T10:10:00"}
+{"run_id":"curated-to-analytics-002","pipeline":"curated_to_analytics","event":"failed","timestamp":"2024-06-01T10:20:00"}
+{"run_id":"partner-ingestion-003","pipeline":"partner_ingestion","event":"started","timestamp":"2024-06-01T11:00:00"}
+
